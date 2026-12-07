@@ -162,7 +162,7 @@
     if (document.getElementById('bkBar')) return;
     var b = document.createElement('div'); b.id = 'bkBar';
     b.setAttribute('style', 'background:' + (BK.bg || '#111') + ';color:' + (BK.fg || '#fff') + ';border-bottom:1px solid ' + (BK.line || '#333') + ';font:600 13px/1.35 "Barlow",system-ui,sans-serif;padding:6px 12px;text-align:center');
-    b.textContent = BK.name + ' edition: every price, edge and bet on this site is ' + BK.name + ' only. Notes that mention other books come from the main site.';
+    b.textContent = BK.name + ' edition: every price, edge and bet on this site is ' + BK.name + ' only.' + (BK.scrub ? '' : ' Notes that mention other books come from the main site.');
     var nav = document.querySelector('.sn'); if (nav && nav.parentNode) nav.parentNode.insertBefore(b, nav.nextSibling); else document.body.insertBefore(b, document.body.firstChild);
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', add); else add();
