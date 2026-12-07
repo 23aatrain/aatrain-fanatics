@@ -15,7 +15,7 @@ SRC, OUT = sys.argv[1], sys.argv[2]
 BK = json.load(open(os.path.join(OUT, 'book.json')))
 NAME, SLUG = BK['name'], BK['slug']
 SKIP_TOP = {'.git', '.github', 'tools', 'README.md', 'golf-live.html', 'golf-data', 'golfers', 'maker.html'}   # golf = FanDuel DFS, Maker lab = Novig only: dropped
-OWN = {'book-only.js', 'book.json', 'tools', '.github', '.git', 'README.md', '.nojekyll'}          # this repo's own files
+OWN = {'book-only.js', 'polymarket-only.js', 'book.json', 'tools', '.github', '.git', 'README.md', '.nojekyll'}          # this repo's own files
 
 BOOKS4 = 'FanDuel, BetMGM, Caesars and Fanatics'
 ONE = "{69:'%s'}" % NAME   # every Action Network book slot carries this book's prices (book-only.js); pages list just the one
@@ -36,7 +36,7 @@ EDITS = {
     'lines.html': [
         ("const AN_BOOKS = {69:'FanDuel', 75:'BetMGM', 49:'Caesars', 2988:'Fanatics'};", "const AN_BOOKS = %s;   // %s edition (book-only.js)" % (ONE, NAME)),
         ("const PER_BOOKS = Object.assign({}, AN_BOOKS, {4616:'theScore'});", "const PER_BOOKS = %s;" % ONE),
-        ("const UFC_FALLBACK = { 69: [69, 1006], 75: [75], 49: [49, 123, 1005, 3120], 2988: [2988], 4616: [4616] };", "const UFC_FALLBACK = { 69: [69] };"),
+        ("const UFC_FALLBACK = { 69: [69, 1006], 75: [75], 49: [49, 123, 1005, 3120], 2988: [2988], 4616: [4616] };", "const UFC_FALLBACK = %s;" % ('{ 69: [69] }' if BK.get('ufc', True) else '{}')),
         (BOOKS4 + ' (from Action Network', NAME + ' (from Action Network'),
     ],
     'cbb-grades.html': [
@@ -79,8 +79,8 @@ def main():
                 n = t.count(old); t = t.replace(old, new)
             if not n: warn.append(f'{f}: no match for {str(getattr(old, "pattern", old))[:70]!r}')
         open(p, 'w', encoding='utf-8').write(t)
-    cfg = json.dumps({k: BK[k] for k in ('id', 'name', 'bg', 'fg', 'line')})
-    tag = '<script>window.BOOK_ONLY=%s</script><script src="book-only.js"></script>' % cfg
+    cfg = json.dumps({k: BK[k] for k in ('id', 'name', 'bg', 'fg', 'line') if k in BK})
+    tag = '<script>window.BOOK_ONLY=%s</script><script src="%s"></script>' % (cfg, BK.get('script', 'book-only.js'))
     for f in os.listdir(OUT):
         if not f.endswith('.html'): continue
         p = os.path.join(OUT, f); t = open(p, encoding='utf-8').read()
