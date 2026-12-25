@@ -279,6 +279,33 @@
       "source": "https://si.com/college/unc/tar-heels-biggest-questions-facing-defense-before-duke-mayo-bowl",
       "first_seen": "2026-12-23T14:00:02Z",
       "note": "SI All Tar Heels Dec 23: 'It would be surprising to see Abou Jaoude play, so he is an obvious opt-out' (writer's expectation, not announced); missed UNC's last two games"
+    },
+    {
+      "team": "Duke",
+      "player": "David Anderson",
+      "pos": "DT",
+      "reason": "transfer portal reported",
+      "source": "https://www.si.com/college/duke/blue-devils-football-transfer-portal-tracker-who-in-out",
+      "first_seen": "2026-11-30T12:00:02Z",
+      "note": "only Duke portal departure on SI Blue Devils tracker (published Nov 30, updated Dec 17; entry date unknown, so first_seen is the page's publish time); also listed in portal by Yahoo and SBR trackers; no word on the Holiday Bowl"
+    },
+    {
+      "team": "Virginia",
+      "player": "Cazeem Moore",
+      "pos": "DL",
+      "reason": "eligibility (court injunction reportedly dissolved)",
+      "source": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+      "first_seen": "2026-12-15T12:00:00Z",
+      "note": "SBR tracker (Dec 22 table) lists him 'ineligible', injunction dissolved Dec 15; no dated primary report found; played UVA's last game. He rejoined UVA in August after a court ruling (CVille Right Now Aug 8)"
+    },
+    {
+      "team": "Minnesota",
+      "player": "Anthony Smith",
+      "pos": "EDGE",
+      "reason": "expected NFL draft opt-out",
+      "source": "https://sports.yahoo.com/college-football/articles/gophers-football-ucf-speed-test-161500401.html",
+      "first_seen": "2026-12-23T15:01:00Z",
+      "note": "On3 Dec 23: Fleck named him among potential opt-outs; Pioneer Press Dec 25: Gophers 'likely won't have' him, preparing for the NFL; not confirmed"
     }
   ],
   "absences": [
@@ -2613,6 +2640,15 @@
       "source": "https://sports.yahoo.com/college-football/articles/northwestern-loses-key-defensive-leader-194504262.html",
       "first_seen": "2026-10-15T01:00:44Z",
       "note": "safety; Braun (Roundtable, Dec 24 19:45 UTC): had surgery, will not play the Pinstripe Bowl. Injury first reported Oct 15 (questionable vs Michigan State); missed Northwestern's last regular-season game (old news)"
+    },
+    {
+      "team": "James Madison",
+      "player": "George Pettaway",
+      "reason": "injury",
+      "source": "https://fieldlevelmedia.com/ncaaf/pitt-james-madison-set-for-fenway-bowl-showdown/",
+      "first_seen": "2026-10-23T12:00:00Z",
+      "out_since": "2026-10-22",
+      "note": "RB; lower-body injury vs App State Oct 22 (RotoWire Oct 23), missed JMU's last four games (old news); Field Level Media Dec 24: will be unavailable for the Fenway Bowl"
     }
   ]
 }
