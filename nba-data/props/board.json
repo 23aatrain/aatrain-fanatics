@@ -1,5 +1,5 @@
 {
-"updated": "Wed Dec 30, 2:27 PM ET",
+"updated": "Wed Dec 30, 5:10 PM ET",
 "date": "2026-12-30",
 "games": [
 {
@@ -30,14 +30,14 @@
 }
 ],
 "line": 9.5,
-"odds": -102.0,
-"book": "FanDuel",
+"odds": -105.0,
+"book": "Fanatics",
 "model": {
 "proj": 9.6,
 "min": 20.9,
 "p": 0.461,
 "push": 0.0,
-"ev": -0.086
+"ev": -0.099
 }
 },
 {
@@ -129,14 +129,14 @@
 }
 ],
 "line": 22.5,
-"odds": -115.0,
-"book": "Fanatics",
+"odds": -110.0,
+"book": "theScore Bet",
 "model": {
 "proj": 21.1,
 "min": 33.4,
 "p": 0.398,
 "push": 0.0,
-"ev": -0.257
+"ev": -0.241
 }
 },
 {
@@ -262,14 +262,14 @@
 }
 ],
 "line": 7.5,
-"odds": -135.0,
+"odds": -140.0,
 "book": "Fanatics",
 "model": {
 "proj": 7.3,
 "min": 25.0,
 "p": 0.424,
 "push": 0.0,
-"ev": -0.261
+"ev": -0.272
 }
 },
 {
@@ -301,14 +301,14 @@
 }
 ],
 "line": 22.5,
-"odds": -115.0,
-"book": "BetMGM",
+"odds": -113.0,
+"book": "FanDuel",
 "model": {
 "proj": 19.7,
 "min": 26.9,
 "p": 0.342,
 "push": 0.0,
-"ev": -0.36
+"ev": -0.354
 }
 },
 {
@@ -381,7 +381,7 @@
 }
 }
 ],
-"other_picks": 1
+"other_picks": 3
 },
 {
 "game": "Boston Celtics @ Chicago Bulls",
@@ -514,18 +514,18 @@
 }
 ],
 "line": 15.5,
-"odds": -105.0,
-"book": "Fanatics",
+"odds": -104.0,
+"book": "FanDuel",
 "model": {
 "proj": 14.6,
 "min": 29.8,
 "p": 0.409,
 "push": 0.0,
-"ev": -0.202
+"ev": -0.199
 }
 }
 ],
-"other_picks": 0
+"other_picks": 3
 },
 {
 "game": "Philadelphia 76ers @ Phoenix Suns",
@@ -535,6 +535,38 @@
 "tip_et": "Wed Dec 30, 9:00 PM ET",
 "started": false,
 "props": [
+{
+"player": "VJ Edgecombe",
+"team": "Philadelphia 76ers",
+"stat": "Threes",
+"side": "Under",
+"n_experts": 1,
+"status": "paper",
+"why": "",
+"experts": [
+{
+"name": "Topper",
+"src": "Action Network",
+"rec": "1586-1495-74",
+"units": 88.3,
+"line": 1.5,
+"odds": -107.0,
+"posted": "3:24 PM"
+}
+],
+"line": 1.5,
+"odds": 105.0,
+"book": "BetMGM",
+"model": {
+"proj": 1.5,
+"min": 33.2,
+"p": 0.554,
+"push": 0.0,
+"ev": 0.135
+},
+"logged": "Dec 30 3:59 PM",
+"src": "Action Network"
+},
 {
 "player": "Jaylen Brown",
 "team": "Philadelphia 76ers",
@@ -555,18 +587,18 @@
 }
 ],
 "line": 3.5,
-"odds": 110.0,
-"book": "BetMGM",
+"odds": -144.0,
+"book": "FanDuel",
 "model": {
 "proj": 2.9,
 "min": 29.8,
 "p": 0.327,
 "push": 0.0,
-"ev": -0.312
+"ev": -0.445
 }
 }
 ],
-"other_picks": 0
+"other_picks": 1
 },
 {
 "game": "New York Knicks @ Utah Jazz",
@@ -645,45 +677,15 @@
 "posted": "9:55 AM"
 }
 ],
-"line": 21.5,
-"odds": 105.0,
+"line": 20.5,
+"odds": -115.0,
 "book": "BetMGM",
 "model": {
 "proj": 21.8,
 "min": 34.3,
-"p": 0.474,
+"p": 0.522,
 "push": 0.0,
-"ev": -0.029
-}
-},
-{
-"player": "Karl-Anthony Towns",
-"team": "New York Knicks",
-"stat": "Points",
-"side": "Under",
-"n_experts": 1,
-"status": "model disagrees",
-"why": "The model\u2019s EV is 10% or less at the best price open now.",
-"experts": [
-{
-"name": "Topper",
-"src": "Action Network",
-"rec": "1586-1495-74",
-"units": 88.3,
-"line": 21.5,
-"odds": -121.0,
-"posted": "8:05 AM"
-}
-],
-"line": 20.5,
-"odds": -100.0,
-"book": "FanDuel",
-"model": {
-"proj": 21.8,
-"min": 34.3,
-"p": 0.478,
-"push": 0.0,
-"ev": -0.044
+"ev": -0.024
 }
 },
 {
@@ -707,13 +709,73 @@
 ],
 "line": 12.5,
 "odds": -125.0,
-"book": "Fanatics",
+"book": "BetMGM",
 "model": {
 "proj": 13.3,
 "min": 34.3,
 "p": 0.529,
 "push": 0.0,
 "ev": -0.047
+}
+},
+{
+"player": "Karl-Anthony Towns",
+"team": "New York Knicks",
+"stat": "Points",
+"side": "Under",
+"n_experts": 1,
+"status": "model disagrees",
+"why": "The model\u2019s EV is 10% or less at the best price open now.",
+"experts": [
+{
+"name": "Topper",
+"src": "Action Network",
+"rec": "1586-1495-74",
+"units": 88.3,
+"line": 21.5,
+"odds": -121.0,
+"posted": "8:05 AM"
+}
+],
+"line": 20.5,
+"odds": -102.0,
+"book": "FanDuel",
+"model": {
+"proj": 21.8,
+"min": 34.3,
+"p": 0.478,
+"push": 0.0,
+"ev": -0.054
+}
+},
+{
+"player": "Ace Bailey",
+"team": "Utah Jazz",
+"stat": "Points",
+"side": "Under",
+"n_experts": 1,
+"status": "model disagrees",
+"why": "The model\u2019s EV is 10% or less at the best price open now.",
+"experts": [
+{
+"name": "Topper",
+"src": "Action Network",
+"rec": "1586-1495-74",
+"units": 88.3,
+"line": 13.5,
+"odds": 100.0,
+"posted": "3:24 PM"
+}
+],
+"line": 13.5,
+"odds": 100.0,
+"book": "BetMGM",
+"model": {
+"proj": 15.7,
+"min": 31.0,
+"p": 0.415,
+"push": 0.0,
+"ev": -0.171
 }
 }
 ],
@@ -760,6 +822,38 @@
 "src": "Action Network"
 },
 {
+"player": "Amen Thompson",
+"team": "Houston Rockets",
+"stat": "Rebounds",
+"side": "Under",
+"n_experts": 1,
+"status": "paper",
+"why": "",
+"experts": [
+{
+"name": "Topper",
+"src": "Action Network",
+"rec": "1586-1495-74",
+"units": 88.3,
+"line": 6.5,
+"odds": 113.0,
+"posted": "3:24 PM"
+}
+],
+"line": 7.5,
+"odds": -110.0,
+"book": "Caesars",
+"model": {
+"proj": 7.1,
+"min": 32.4,
+"p": 0.606,
+"push": 0.0,
+"ev": 0.157
+},
+"logged": "Dec 30 4:40 PM",
+"src": "Action Network"
+},
+{
 "player": "Brandin Podziemski",
 "team": "Golden State Warriors",
 "stat": "Rebounds",
@@ -792,6 +886,36 @@
 "src": "Action Network"
 },
 {
+"player": "Alperen Sengun",
+"team": "Houston Rockets",
+"stat": "Points",
+"side": "Under",
+"n_experts": 1,
+"status": "model disagrees",
+"why": "The model\u2019s EV is 10% or less at the best price open now.",
+"experts": [
+{
+"name": "Topper",
+"src": "Action Network",
+"rec": "1586-1495-74",
+"units": 88.3,
+"line": 21.5,
+"odds": -120.0,
+"posted": "9:57 AM"
+}
+],
+"line": 22.5,
+"odds": -105.0,
+"book": "Caesars",
+"model": {
+"proj": 24.6,
+"min": 34.9,
+"p": 0.446,
+"push": 0.0,
+"ev": -0.13
+}
+},
+{
 "player": "Brandon Williams",
 "team": "Golden State Warriors",
 "stat": "Points",
@@ -811,48 +935,18 @@
 }
 ],
 "line": 13.5,
-"odds": -122.0,
-"book": "FanDuel",
+"odds": -125.0,
+"book": "Fanatics",
 "model": {
 "proj": 13.4,
 "min": 18.5,
 "p": 0.45,
 "push": 0.0,
-"ev": -0.181
-}
-},
-{
-"player": "Alperen Sengun",
-"team": "Houston Rockets",
-"stat": "Points",
-"side": "Under",
-"n_experts": 1,
-"status": "model disagrees",
-"why": "The model\u2019s EV is 10% or less at the best price open now.",
-"experts": [
-{
-"name": "Topper",
-"src": "Action Network",
-"rec": "1586-1495-74",
-"units": 88.3,
-"line": 21.5,
-"odds": -120.0,
-"posted": "9:57 AM"
-}
-],
-"line": 21.5,
-"odds": -120.0,
-"book": "FanDuel",
-"model": {
-"proj": 24.6,
-"min": 34.9,
-"p": 0.4,
-"push": 0.0,
-"ev": -0.267
+"ev": -0.19
 }
 }
 ],
-"other_picks": 0
+"other_picks": 2
 }
 ]
 }
